@@ -1,0 +1,12 @@
+const { parentPort } = require('worker_threads');
+
+function fibonacci(n) {
+  if (n <= 1) return n;
+  return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+parentPort.on('message', (n) => {
+  console.log(`   🔵 Worker: Computing fibonacci(${n})...`);
+  const result = fibonacci(n);
+  parentPort.postMessage(result);
+});

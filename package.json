@@ -1,0 +1,28 @@
+{
+  "name": "worker-threads-practice",
+  "version": "1.0.0",
+  "description": "Comprehensive learning project for Node.js Worker Threads",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "hello": "node 00-basics/hello-worker.js",
+    "calculator": "node 01-simple-example/calculator-worker.js",
+    "fibonacci": "node 02-cpu-intensive/fibonacci.js",
+    "transfer": "node 03-data-transfer/transferable-objects.js",
+    "pool": "node 04-pool-management/worker-pool.js",
+    "benchmark": "node 05-performance-comparison/benchmark.js",
+    "all": "npm run hello && npm run calculator && npm run fibonacci && npm run transfer && npm run pool && npm run benchmark"
+  },
+  "keywords": [
+    "worker-threads",
+    "nodejs",
+    "parallel",
+    "concurrency",
+    "multi-threaded"
+  ],
+  "author": "Learning Project",
+  "license": "MIT",
+  "engines": {
+    "node": ">=10.5.0"
+  }
+}
